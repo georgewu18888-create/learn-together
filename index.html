@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#113f37">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="生活识字">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; worker-src 'self'; media-src 'self' blob: data:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; manifest-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'">
+  <link rel="apple-touch-icon" href="./small.png">
+  <link rel="icon" href="./small.png">
+  <link rel="manifest" href="./course.webmanifest" crossorigin="use-credentials">
+  <link rel="preload" as="image" href="./art/hello.webp">
+  <title>一起生活</title>
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./scenes.css">
+  <link rel="stylesheet" href="./reader.css">
+  <link rel="stylesheet" href="./journey.css">
+  <link rel="stylesheet" href="./discover.css">
+  <link rel="stylesheet" href="./pocket.css">
+  <link rel="stylesheet" href="./families.css">
+  <link rel="stylesheet" href="./lines.css">
+  <link rel="stylesheet" href="./notices.css">
+</head>
+<body>
+<main id="app" tabindex="-1">
+  <section class="splash"><img src="art/hello.webp" alt=""><h1>一起生活</h1>
+    <p id="opening" role="status">正在打开课程…</p>
+    <div class="openChoices">
+      <a class="action gold" href="./"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg>重新打开完整课程</a>
+      <a class="introOnly" href="./start.html">先看入门故事</a>
+    </div>
+  </section>
+</main>
+<p id="toast" role="status" hidden></p>
+<script src="./course.js"></script>
+<script src="./records.js"></script>
+<script src="./scenes.js"></script>
+<script src="./engine/voice-map.js"></script>
+<script src="./tone-index.js"></script>
+<script src="./tones.js"></script>
+<script src="./audio.js"></script>
+<script src="./pocket.js"></script>
+<script src="./families.js"></script>
+<script src="./lines.js"></script>
+<script src="./notices.js"></script>
+<script src="./reader.js"></script>
+<script src="./actions.js"></script>
+<script src="./trail.js"></script>
+<script src="./recall.js"></script>
+<script src="./discover.js"></script>
+<script src="./decide.js"></script>
+<script src="./journey.js"></script>
+<script src="./main.js"></script>
+<script src="./offline.js"></script>
+</body></html>
+<!--life100-root-->
