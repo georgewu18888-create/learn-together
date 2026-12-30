@@ -1,0 +1,39 @@
+.pk .pad{gap:13px}
+.pk .pkWord{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);text-align:center;
+  font-size:clamp(34px,10vw,54px);padding:clamp(12px,3dvh,30px) 8px;
+  line-height:1.28;color:var(--pine);overflow-wrap:anywhere;text-wrap:balance
+}
+.pk .pkRow{display:grid;grid-template-columns:minmax(0,1fr) 50px;align-items:center;gap:10px}
+.pk .pkRow .round,.pk .pkFlag{background:transparent;border:1px solid #869d92;color:var(--green)}
+.pk .pkRow .strip{min-height:70px;padding:9px 12px}
+.pk .pkRow .strip svg{margin:0}
+.pk .pkFlag{font-size:18px;min-height:50px}
+.pk #pkSave svg{color:var(--gold);fill:var(--gold);background:var(--pine);padding:7px;border-radius:50%;width:40px;height:40px}
+.pk .decisionList{gap:8px}
+.pk .answerTile{min-height:58px;line-height:1.32;font-size:clamp(19px,5vw,24px);padding:9px 8px;gap:8px}
+.pk .decisionScene h2{overflow-wrap:anywhere}
+.pk .decisionScene img{height:clamp(55px,10dvh,92px)}
+.pk .answerTile.pkMatch{font-size:clamp(24px,7vw,32px);min-height:62px}
+.pk .pill{min-height:48px;padding-inline:7px}
+.pk .answerTile[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:white}
+@media(max-height:680px),(max-width:350px){
+  .pk .pad{gap:9px;padding-top:11px}
+  .pk .tell{font-size:18px;padding:9px 11px;min-height:53px}
+  .pk .action{min-height:51px;padding:8px;font-size:19px}
+  .pk .pkWord{padding-block:11px}
+  .pk .answerTile{font-size:18px;padding:8px 5px}
+  .pk .decisionScene h2{font-size:25px}
+  #app.pk header{padding-block:8px}
+  .pk header .round{height:46px;width:46px}
+}
+@media(orientation:landscape) and (max-height:500px) and (min-width:520px){
+  .pk .pad{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px;padding:8px 12px 13px}
+  .pk .pkRow,.pk .pad>small,.pk #pkClear,.pk #pkStart{grid-column:1/-1}
+  .pk .decisionScene,.pk .decisionScene+.tell,.pk #pkHelp{grid-column:1}
+  .pk .decisionList{grid-column:2;grid-row:1/3}
+  .pk #pkConfirm{grid-column:2;grid-row:3}
+  .pk .answerTile{min-height:47px;font-size:17px}
+  .pk .decisionScene img{height:48px}
+  .pk .tell,.pk .action{font-size:17px;padding:7px}
+}

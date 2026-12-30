@@ -1,0 +1,177 @@
+/* 查字小路. The image, spoken question and decisions share a single reading order. */
+.find3 .fd-body{
+  --gap:clamp(12px,2.1dvh,22px);
+  display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap);
+  padding-bottom:calc(var(--bottom) + 5px);
+}
+.find3 .fd-picture{
+  isolation:isolate;position:relative;display:grid;place-items:center;
+  height:clamp(235px,40dvh,410px);padding:36px var(--side) 6px;
+  background:#204740;overflow:hidden;
+}
+.find3 .fd-use .fd-picture,.find3 .fd-compare .fd-picture,.find3 .fd-result .fd-picture{
+  height:clamp(183px,30dvh,308px)
+}
+.find3 .fd-backdrop,.find3 .fd-picture::before{
+  content:"";position:absolute;inset:0;width:100%;height:100%;z-index:-2;
+}
+.find3 .fd-stall{object-position:50% 7%}
+.find3 .fd-market{object-position:50% 41%;filter:blur(3px)}
+.find3 .fd-hall{object-position:50% 8%}
+.find3 .fd-picture::before{
+  z-index:-1;background:linear-gradient(#0b302de8,#0f312839 33%,#1029230d 61%,#0a241e91 100%);
+}
+.find3 .fd-caption{
+  position:absolute;top:10px;left:var(--side);right:var(--side);
+  display:flex;align-items:baseline;justify-content:space-between;
+  color:#fffef6;text-shadow:0 1px 3px #09221c;font-weight:650;font-size:18px;
+}
+.find3 .fd-caption span+span{font-size:16px;font-variant-numeric:tabular-nums}
+.find3 .fd-word{display:grid;place-items:center;gap:clamp(12px,2.5dvh,22px);max-width:100%;padding-inline:clamp(12px,3.8vw,18px);border-radius:16px}
+.find3 .fd-word.speaking{box-shadow:none!important}
+.find3 .fd-word.speaking>.fd-sign{outline:4px solid var(--gold);outline-offset:3px}
+.find3 .fd-lookup{
+  display:inline-flex;align-items:center;gap:9px;border-radius:24px;padding:9px 20px;
+  background:#0c372eef;color:white;border:1px solid #ffffffac;
+  font-size:clamp(18px,5vw,22px);box-shadow:0 2px 8px #08262040;
+}
+.find3 .fd-start .fd-caption+button[aria-label="点字听一听"] .fd-lookup{
+  background:var(--gold);color:var(--pine);border-color:#ffdd8d;
+}
+.find3 .fd-sign{
+  position:relative;display:flex;align-items:center;justify-content:center;
+  min-width:min(73vw,340px);max-width:100%;padding:.39em .65em;
+  background:#fffdf4;color:#153c36;box-shadow:0 6px 15px #10191857;
+  font-size:clamp(39px,min(12.2vw,7.1dvh),58px);line-height:1.28;
+}
+.find3 .fd-sign strong{letter-spacing:.04em;font-weight:750;white-space:nowrap}
+.find3 .fd-second .fd-sign strong{letter-spacing:.075em}
+.find3 .fd-use .fd-sign{padding-block:.24em}
+.find3 .fd-paper{
+  background:linear-gradient(104deg,#fff7dc,#fffdf4 60%,#fff4d6);
+  border:1px solid #efe1bf;color:#32281a;
+}
+.find3 .fd-paper::before{
+  content:"";position:absolute;width:32%;height:.38em;top:-.19em;
+  background:#f1d9a9ce;box-shadow:0 1px 1px #826f4733;transform:rotate(-3deg);
+}
+.find3 .fd-second .fd-paper{
+  border:2px solid #fbf3dd;outline:2px solid #974132;outline-offset:-7px;
+  color:#7b2e23;background:#fffdf7;
+}
+.find3 .fd-phone,.find3 .fd-chat{
+  padding-inline:.55em;background:#f7fafc;border-radius:.38em;
+  border:1px solid #fff;color:#193b3f;
+}
+.find3 .fd-phone{border-top:.15em solid #27595d;border-radius:.16em}
+.find3 .fd-second .fd-phone{border:1px solid #fff;border-radius:.45em}
+.find3 .fd-chat::before{
+  position:absolute;content:"";left:-.18em;top:40%;width:.4em;height:.4em;
+  background:inherit;transform:rotate(45deg);border-radius:2px;
+}
+.find3 .fd-second .fd-chat{background:#dff9d9;border-color:#bfe5b9}
+.find3 .fd-second .fd-chat::before{left:auto;right:-.18em}
+.find3 .fd-missing{
+  display:inline-block;vertical-align:-.09em;width:1.06em;height:1em;margin-right:.07em;
+  background:repeating-linear-gradient(130deg,#bdc4c0 0 5px,#e1e4df 5px 11px);border-radius:4px;
+}
+.find3 .fd-rail,.find3 .fd-sign.fd-signpost{
+  background:#10446b;color:#fff;border:3px solid #f5f5ed;border-radius:7px;
+  box-shadow:0 3px 0 #576b71,0 7px 12px #06191e4a;
+}
+.find3 .fd-rail{
+  background:#102827 radial-gradient(#78a49730 .8px,transparent 1.2px) 0 0/4px 4px;
+  color:#ffe098;border-color:#ced9d4;text-shadow:0 0 12px #f1bb3938;
+}
+.find3 .fd-sign.fd-rail{padding-inline:.33em;gap:.33em}
+.find3 .fd-rail small{font-size:.54em;font-variant-numeric:tabular-nums}
+.find3 .fd-second .fd-rail{color:white;background:#1e4564;text-shadow:none}
+.find3 .fd-second .fd-signpost{background:#0c5c51;outline:1px solid #fff9;outline-offset:-7px}
+.find3 .fd-signpost::before,.find3 .fd-signpost::after{
+  content:"";position:absolute;width:.2em;height:.2em;left:.23em;border-radius:50%;
+  background:linear-gradient(130deg,#ffffff,#abbabb 38%,#677976 53%,#dadfdd);box-shadow:0 1px 2px #08242199;
+}
+.find3 .fd-signpost::after{left:auto;right:.23em}
+.find3 .fd-tag{
+  gap:.4em;border:2px solid #fff5db;border-radius:.22em;background:#ffedb7;color:#752e1e;
+  outline:1px solid #b06b2b;outline-offset:-6px;
+}
+.find3 .fd-tag::before{
+  content:"";position:absolute;left:.22em;width:.26em;height:.26em;border-radius:50%;
+  background:radial-gradient(circle at 45% 60%,#573625 35%,#b9904d 47%,#fff4d8 61%);
+}
+.find3 .fd-second .fd-tag{background:#fffdf2;outline-color:#912d1e}
+.find3 .fd-tag small{color:#992e18;font-size:.68em;padding-right:.4em;border-right:1px dashed #99462e}
+
+/* The familiar speaker stays next to the short on-screen caption. */
+.find3 .fd-speech{
+  position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;
+  align-items:center;gap:12px;width:calc(100% - 2 * var(--side));margin:-8px auto 0;
+  color:var(--pine);background:white;box-shadow:0 2px 1px #133f3629;
+  padding:13px;border-radius:20px;text-align:left;
+  font-size:clamp(19px,5.3vw,24px);line-height:1.45;
+}
+.find3 .fd-speech img{
+  width:clamp(55px,16vw,75px);aspect-ratio:1;object-position:50% 18%;
+  border-radius:50%;box-shadow:0 0 0 2px #c6d6cf;
+}
+.find3 .fd-speech svg{color:var(--green)}
+.find3 .fd-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap);margin-inline:var(--side)}
+.find3 .fd-tools,.find3 .fd-minor,.find3 .fd-choices{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;
+}
+.find3 .fd-quiet{
+  min-height:48px;font-size:clamp(18px,4.6vw,22px);color:#335951;
+  display:flex;justify-content:center;align-items:center;gap:8px;border-radius:14px;
+}
+.find3 .fd-choice,.find3 .fd-pair button{
+  display:flex;align-items:center;justify-content:center;gap:.36em;
+  color:var(--pine);background:#fff;border:2px solid #a3bcb4;
+  border-radius:18px;font-size:clamp(20px,5.5vw,25px);padding:12px 5px;min-height:70px;
+}
+.find3 .fd-choice{flex-direction:column;min-height:96px;gap:5px}
+.find3 .fd-choice.heard{border-color:#75a792}
+.find3 .fd-choice[aria-pressed=true]{
+  border-color:var(--green);background:#d7f0e2;box-shadow:inset 0 0 0 2px var(--green);
+}
+.find3 .fd-pair{display:grid;gap:11px}
+.find3 .fd-pair button{font-size:clamp(29px,8.8vw,39px);letter-spacing:.07em}
+.find3 .fd-tools .action{padding:10px 4px;font-size:clamp(17px,4.7vw,22px);gap:6px}
+.find3 #fdConfirm:disabled{opacity:1;background:#ede9dd;color:#6c746c}
+.find3 #fdFeedback{
+  background:#fff1ca;border-radius:14px;text-align:left;padding:12px;
+  line-height:1.48;font-size:19px;font-weight:600;
+}
+@media(max-height:680px){
+  .find3 .fd-body{--gap:10px}
+  .find3 .fd-picture{height:clamp(216px,40dvh,265px)}
+  .find3 .fd-use .fd-picture,.find3 .fd-compare .fd-picture,.find3 .fd-result .fd-picture{height:clamp(157px,28.5dvh,196px)}
+  .find3 .fd-picture{padding-top:32px}
+  .find3 .fd-caption{top:7px;font-size:16px}
+  .find3 .fd-sign{font-size:clamp(34px,min(11.8vw,6.5dvh),42px);padding-block:.28em}
+  .find3 .fd-use .fd-word{gap:9px}
+  .find3 .fd-lookup{font-size:17px;padding:6px 16px}
+  .find3 .fd-speech{gap:9px;font-size:18px;padding:10px;margin-top:-5px}
+  .find3 .fd-speech img{width:48px}
+  .find3 .fd-controls .action{min-height:54px}
+  .find3 .fd-choice{padding:7px 3px;min-height:76px}
+  .find3 .fd-pair button{min-height:59px;padding:7px 2px}
+}
+@media(max-width:350px){
+  .find3 .fd-tools .action{font-size:16px}
+  .find3 .fd-choice{font-size:18px}
+}
+@media(orientation:landscape) and (min-width:600px) and (max-height:595px){
+  #app.find3 header{padding-block:6px}
+  .find3 .fd-body{grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);gap:14px;align-items:center;padding:9px 14px var(--bottom)}
+  .find3 .fd-picture,.find3 .fd-use .fd-picture,.find3 .fd-compare .fd-picture,.find3 .fd-result .fd-picture{
+    height:clamp(150px,47dvh,235px);border-radius:16px;
+  }
+  .find3 .fd-sign{min-width:min(37vw,290px);font-size:clamp(30px,5vw,40px)}
+  .find3 .fd-speech{font-size:17px;width:100%;padding:9px;gap:8px;margin-top:3px}
+  .find3 .fd-speech img{width:44px}
+  .find3 .fd-controls{margin-inline:0;gap:10px}
+  .find3 .fd-controls .action{font-size:18px}
+  .find3 .fd-choice{font-size:18px}
+  .find3 .fd-tools .action{font-size:16px}
+}

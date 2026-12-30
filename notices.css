@@ -1,0 +1,38 @@
+.noticeList>small{font-size:17px;line-height:1.5;text-align:center;color:var(--green)}
+.noticeList .pair .strip{min-width:0;flex:1}
+.noticePad{gap:12px;padding-top:10px}
+.noticeScene{min-height:clamp(135px,23dvh,250px);background-position:center 35%;background-size:cover;border-radius:21px;padding:24px 14px;display:flex;align-items:center;justify-content:center}
+.streetLabel{font-size:clamp(27px,7.9vw,42px);line-height:1.42;font-weight:750;letter-spacing:.04em;padding:13px 17px;border-radius:6px;box-shadow:0 4px 16px #09232166;background:#fffef4;color:#153a33;outline:2px solid #286251;outline-offset:-6px;max-width:100%;text-align:center;overflow-wrap:anywhere}
+.second .streetLabel{background:#163e52;color:#fff;outline-color:#f8f5e1;font-family:"Songti SC","SimSun",serif}
+.streetLabel.longer{font-size:clamp(23px,6.1vw,31px);text-wrap:balance}
+.noticePad .tell{font-size:clamp(19px,5.6vw,24px);line-height:1.43}
+.noticePad .duo .action{min-height:54px;font-size:clamp(17px,4.9vw,21px);padding:8px}
+.noticeActions{display:grid;gap:9px}
+.stepOption{display:grid;grid-template-columns:minmax(0,1fr) 52px;gap:12px;align-items:center}
+.doThing{width:100%;min-height:66px;display:flex;align-items:center;justify-content:flex-start;gap:12px;background:#fff;color:var(--pine);padding:9px 14px;border:2px solid #aac7ba;border-radius:15px;font-size:clamp(21px,6vw,26px);font-weight:700;text-align:left;overflow-wrap:anywhere}
+.doThing:active{background:var(--gold)}
+.doThing svg,.numberBadge{height:36px;width:36px;color:#246956;flex:none}
+.numberBadge{display:grid;place-content:center;color:white;background:#246956;font-size:22px;border-radius:10px}
+.stepOption .round{width:52px;height:52px}
+#noticeDetail,#whyNow{font-size:clamp(21px,5.9vw,25px);line-height:1.5;background:#f7ebcc;color:#423b20;padding:13px;border-radius:15px;margin:0}
+.statement{background:#10473e;color:var(--paper);font-size:clamp(23px,6.4vw,32px);line-height:1.52;min-height:75px;padding:14px;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:16px;overflow-wrap:anywhere}
+.statement svg{color:var(--gold);flex:none}
+.noticed .panorama{height:clamp(119px,22dvh,230px);object-position:50% 31%}
+@media(max-height:670px){.noticeScene{min-height:110px;padding:13px}.doThing{min-height:56px}.noticePad{gap:8px}.noticeActions{gap:7px}.stepOption .round{width:48px;height:48px}}
+#noticeDetail{scroll-margin:85px 0 17px}
+@media(max-width:355px) and (max-height:590px){
+ .noticeScene{padding:9px;min-height:90px}
+ .noticePad .streetLabel{font-size:24px;line-height:1.32;padding:10px 14px}
+ .noticePad .streetLabel.longer{font-size:21px}
+ .noticePad .tell{font-size:18px;min-height:44px;padding-block:6px}
+ .noticePad{padding-top:5px}
+ .noticePad .duo .action,.noticePad .doThing{min-height:49px;padding:5px 7px}
+ .noticeActions{gap:6px}
+}
+@media(orientation:landscape) and (max-height:540px) and (min-width:535px){
+ .noticePad{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+ .noticePad>*{grid-column:1}
+ .noticePad .noticeActions{grid-column:2;grid-row:1/span 4;position:sticky;top:80px}
+ .noticePad .tell{font-size:18px}
+ .noticePad .streetLabel{font-size:22px}
+}
